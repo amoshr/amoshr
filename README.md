@@ -49,16 +49,16 @@ flowchart LR
 
 | # | Project | Type | Tools | Repo |
 |:---:|---|---|---|---|
-| 1 | **Local Council Spending Pipeline** | Programme project (synthetic data) | Python (pandas), PostgreSQL, Power BI, BRD | [council-spending-analysis](https://github.com/amoshr/council-spending-analysis) |
-| 2 | **UK New Car and Van Registrations** | Portfolio project (fictional client, real DfT/DVLA data) | SQL, Power BI, Excel, BRD | [uk-vehicle-registrations](https://github.com/amoshr/uk-vehicle-registrations) |
-| 3 | **Credit Card Fraud Analytics** | Programme capstone | SQL, Advanced Excel, Power BI, BRD | [credit-card-fraud-analysis](https://github.com/amoshr/credit-card-fraud-analysis) |
-| 4 | **Canteen Ordering System** | Requirements case study | BRD, RACI, swimlane, ER diagram, prototype | [canteen-ordering-system](https://github.com/amoshr/canteen-ordering-system) |
+| 1 | **Local Council Spending Project** | Programme project (synthetic data) | Python (pandas), PostgreSQL, Power BI, BRD | [local-council-spending-project](https://github.com/amoshr/local-council-spending-project) |
+| 2 | **UK New Car and Van Registrations** | Portfolio project (fictional client, real DfT/DVLA data) | SQL, Power BI, Excel, BRD | [uk-new-car-van-registrations](https://github.com/amoshr/uk-new-car-van-registrations) |
+| 3 | **Credit Card Fraud Analytics** | Programme capstone | SQL, Advanced Excel, Power BI, BRD | [credit-card-fraud-analytics](https://github.com/amoshr/credit-card-fraud-analytics) |
+| 4 | **Unilever Canteen Ordering System** | Requirements case study | BRD, RACI, swimlane, ER diagram, prototype | [unilever-canteen-ordering-system](https://github.com/amoshr/unilever-canteen-ordering-system) |
 | 5 | **WhatsApp Pay** | Requirements case study | BRD, use case diagram, process flows, wireframes | [whatsapp-pay-requirements](https://github.com/amoshr/whatsapp-pay-requirements) |
 
-### 1. Local Council Spending Pipeline
+### 1. Local Council Spending Project
 **Question:** Can a council finance team trust its spending figures, and see where spend differs from budget, without losing track of the rows it removes?
 
-<p align="center"><a href="https://github.com/amoshr/council-spending-analysis"><img src="card-council.png" alt="Council Spending Pipeline" width="85%"></a></p>
+<p align="center"><a href="https://github.com/amoshr/local-council-spending-project"><img src="card-council.png" alt="Local Council Spending Project" width="85%"></a></p>
 
 | Result | Detail |
 |---|---|
@@ -92,7 +92,7 @@ flowchart LR
 - Built DAX measures and a 4-page Power BI dashboard.
 - Checked the numbers with SQL. The check caught a slicer that was filtering to cars only.
 
-<p align="center"><img src="https://raw.githubusercontent.com/amoshr/uk-vehicle-registrations/main/Dashboard_4a.png" alt="UK vehicle registrations Power BI dashboard" width="85%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/amoshr/uk-new-car-van-registrations/main/Dashboard_4a.png" alt="UK vehicle registrations Power BI dashboard" width="85%"></p>
 
 ### 3. Credit Card Fraud Analytics
 **Objective:** find unusual credit card spending patterns and possible fraud risks through transaction analysis.
@@ -111,7 +111,7 @@ Two course case studies. They are not real client projects. Each repo has the fu
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/amoshr/canteen-ordering-system"><img src="card-canteen.png" alt="Canteen Ordering System"></a><br><b>Canteen Ordering System</b><br>Pre-order lunch before 11:00 am. Food waste target: 25% to below 15%. <a href="https://amosh-canteen-prototype.lovable.app">Open the prototype</a> (sample data, built with an AI app builder).</td>
+    <td width="50%"><a href="https://github.com/amoshr/unilever-canteen-ordering-system"><img src="card-canteen.png" alt="Unilever Canteen Ordering System"></a><br><b>Unilever Canteen Ordering System</b><br>Pre-order lunch before 11:00 am. Food waste target: 25% to below 15%. <a href="https://amosh-canteen-prototype.lovable.app">Open the prototype</a> (sample data, built with an AI app builder).</td>
     <td width="50%"><a href="https://github.com/amoshr/whatsapp-pay-requirements"><img src="card-whatsapp.png" alt="WhatsApp Pay"></a><br><b>WhatsApp Pay</b><br>Send money inside a chat. 10 features, 26 requirements, 10 risks, 2 future-state flows and wireframes.</td>
   </tr>
 </table>
